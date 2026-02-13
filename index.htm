@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Card Game</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-brain"></i> Memory Card Game</h1>
+            <p class="subtitle">Match pairs of cards to win!</p>
+        </header>
+
+        <div class="game-info">
+            <div class="score-board">
+                <div class="score-item">
+                    <span class="label">Moves:</span>
+                    <span id="moves" class="value">0</span>
+                </div>
+                <div class="score-item">
+                    <span class="label">Matches:</span>
+                    <span id="matches" class="value">0/6</span>
+                </div>
+                <div class="score-item">
+                    <span class="label">Time:</span>
+                    <span id="timer" class="value">0s</span>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button id="start-btn" class="btn">
+                    <i class="fas fa-play"></i> Start Game
+                </button>
+                <button id="reset-btn" class="btn">
+                    <i class="fas fa-redo"></i> Reset
+                </button>
+            </div>
+        </div>
+
+        <div class="game-board" id="game-board">
+            <!-- Cards will be generated here by JavaScript -->
+        </div>
+
+        <div class="instructions">
+            <h3><i class="fas fa-info-circle"></i> How to Play</h3>
+            <ol>
+                <li>Click on any card to reveal it</li>
+                <li>Click on another card to find its match</li>
+                <li>If they match, they stay face-up</li>
+                <li>If not, they flip back after 1 second</li>
+                <li>Match all pairs to win the game!</li>
+            </ol>
+        </div>
+
+        <div class="message" id="message"></div>
+
+        <!-- ဒါကို ထည့်ထားပါ -->
+        <footer class="footer">
+            <p>Hein Htet Aung, ib250403</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
